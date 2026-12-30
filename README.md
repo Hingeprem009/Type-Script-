@@ -1,2 +1,2 @@
 # Type-Script-
-Learning Type-Script for Angular Js :))
+Learning Type-Script :))
