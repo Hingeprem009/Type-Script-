@@ -8,18 +8,24 @@ interface Person {
 interface Student extends Person {
     course: string;
     rollNumber: number;
+    displayInfo(): void;
 }
 
 // Create a student object.
-let data1: Student = {
+let valinfo: Student = {
     name: "Prem",
     age: 20,
     course: "Computer Science",
-    rollNumber: 101
+    rollNumber: 101,
+
+    // Implement the interface method.
+    displayInfo() {
+        console.log("Name:", this.name);
+        console.log("Age:", this.age);
+        console.log("Course:", this.course);
+        console.log("Roll Number:", this.rollNumber);
+    }
 };
 
-// Display student information.
-console.log("Name:", data1.name);
-console.log("Age:", data1.age);
-console.log("Course:", data1.course);
-console.log("Roll Number:", data1.rollNumber);
+// Call the method.
+valinfo.displayInfo();
